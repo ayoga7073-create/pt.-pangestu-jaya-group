@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PT. Pangestu Jaya Group</title>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+html{scroll-behavior:smooth}
+.hero{
+background:linear-gradient(rgba(15,23,42,0.8),rgba(15,23,42,0.8)),
+url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600');
+background-size:cover;
+background-position:center;
+}
+.glass{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.1);
+}
+</style>
+</head>
+
+<body class="bg-slate-950 text-white font-sans">
+
+<!-- NAVBAR -->
+<nav class="fixed w-full bg-black/70 backdrop-blur-md z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+    <h1 class="font-bold tracking-widest">PANGESTU JAYA</h1>
+    <div class="space-x-6 hidden md:flex">
+      <a href="#about">Tentang</a>
+      <a href="#services">Layanan</a>
+      <a href="#projects">Proyek</a>
+      <a href="#career">Karir</a>
+      <a href="#contact">Kontak</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero h-screen flex items-center justify-center text-center">
+  <div>
+    <h2 class="text-5xl md:text-6xl font-bold mb-6">
+      PT. Pangestu Jaya Group
+    </h2>
+    <p class="text-slate-300 mb-8">
+      Solusi Inovatif • Profesional • Terpercaya
+    </p>
+    <a href="#about" class="bg-sky-500 px-8 py-3 rounded-full hover:bg-sky-600 transition">
+      Jelajahi
+    </a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 bg-slate-900 text-center px-6">
+  <h3 class="text-3xl font-bold mb-6">Tentang Perusahaan</h3>
+  <p class="max-w-4xl mx-auto text-slate-400">
+    PT. Pangestu Jaya Group adalah perusahaan nasional yang bergerak
+    di bidang konstruksi, teknologi, dan konsultasi bisnis.
+    Kami berkomitmen menghadirkan solusi inovatif dengan standar profesional.
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-24 bg-slate-950 px-6">
+  <div class="text-center mb-16">
+    <h3 class="text-3xl font-bold">Layanan Kami</h3>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+    <div class="glass p-8 rounded-2xl hover:scale-105 transition">
+      <h4 class="font-bold mb-4 text-xl">Konstruksi</h4>
+      <p class="text-slate-400">Pembangunan gedung dan infrastruktur berkualitas tinggi.</p>
+    </div>
+
+    <div class="glass p-8 rounded-2xl hover:scale-105 transition">
+      <h4 class="font-bold mb-4 text-xl">Teknologi</h4>
+      <p class="text-slate-400">Transformasi digital dan sistem IT modern.</p>
+    </div>
+
+    <div class="glass p-8 rounded-2xl hover:scale-105 transition">
+      <h4 class="font-bold mb-4 text-xl">Konsultasi</h4>
+      <p class="text-slate-400">Strategi bisnis profesional dan berkelanjutan.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="py-24 bg-slate-900 px-6">
+  <div class="text-center mb-16">
+    <h3 class="text-3xl font-bold">Proyek Kami</h3>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800" class="rounded-xl">
+    <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?q=80&w=800" class="rounded-xl">
+    <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=800" class="rounded-xl">
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="py-24 bg-slate-950 text-center">
+  <h3 class="text-3xl font-bold mb-12">Statistik Perusahaan</h3>
+  <div class="grid md:grid-cols-3 gap-10 max-w-4xl mx-auto">
+    <div>
+      <h4 class="text-5xl font-bold counter" data-target="120">0</h4>
+      <p class="text-slate-400">Proyek Selesai</p>
+    </div>
+    <div>
+      <h4 class="text-5xl font-bold counter" data-target="75">0</h4>
+      <p class="text-slate-400">Klien Aktif</p>
+    </div>
+    <div>
+      <h4 class="text-5xl font-bold counter" data-target="12">0</h4>
+      <p class="text-slate-400">Tahun Pengalaman</p>
+    </div>
+  </div>
+</section>
+
+<!-- CAREER -->
+<section id="career" class="py-24 bg-slate-900 px-6 text-center">
+  <h3 class="text-3xl font-bold mb-6">Karir</h3>
+  <p class="text-slate-400 mb-8">Bergabunglah bersama tim profesional kami.</p>
+
+  <form class="max-w-xl mx-auto space-y-4">
+    <input type="text" placeholder="Nama Lengkap" class="w-full p-3 rounded bg-slate-800">
+    <input type="email" placeholder="Email" class="w-full p-3 rounded bg-slate-800">
+    <input type="file" class="w-full p-3 rounded bg-slate-800">
+    <button class="w-full bg-sky-500 py-3 rounded hover:bg-sky-600">
+      Kirim Lamaran
+    </button>
+  </form>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24 bg-slate-950 text-center px-6">
+  <h3 class="text-3xl font-bold mb-6">Kontak Kami</h3>
+  <p class="text-slate-400 mb-6">
+    Email: info@pangestujayagroup.com <br>
+    Telp: +62 812 3456 7890
+  </p>
+
+  <iframe class="mx-auto rounded-xl"
+    src="https://maps.google.com/maps?q=jakarta&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    width="80%" height="300" allowfullscreen>
+  </iframe>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-6 text-center bg-black text-slate-500">
+  © 2026 PT. Pangestu Jaya Group | All Rights Reserved
+</footer>
+
+<script>
+const counters=document.querySelectorAll(".counter");
+counters.forEach(counter=>{
+  const update=()=>{
+    const target=+counter.getAttribute("data-target");
+    const count=+counter.innerText;
+    const inc=target/100;
+    if(count<target){
+      counter.innerText=Math.ceil(count+inc);
+      setTimeout(update,20);
+    }else{
+      counter.innerText=target;
+    }
+  }
+  update();
+});
+</script>
+
+</body>
+</html>
